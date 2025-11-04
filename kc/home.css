@@ -1,0 +1,71 @@
+/* Cherry Blossom Theme - Centered Version */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url('https://www.pixelstalk.net/wp-content/uploads/2025/07/Anime-Hello-Kitty-backgrounds-designed-for-fans-of-the-beloved-character.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    color: #4b2c20; /* soft brown text */
+    text-align: center; /* centers all text */
+}
+
+.navbar {
+    background: rgba(255, 182, 193, 0.85); /* translucent pink */
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(6px);
+    text-align: center;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+}
+
+.navbar li {
+    display: inline;
+    margin: 0 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #4b2c20;
+    font-size: 20px;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar a:hover {
+    color: #e91e63; /* cherry pink hover */
+    transform: scale(1.1);
+}
+
+.content {
+    margin-top: 120px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 40px 60px;
+    border-radius: 15px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.content h1 {
+    color: #d81b60;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 18px;
+    color: #5d4037;
+    margin: 0 auto;
+    max-width: 600px;
+}
